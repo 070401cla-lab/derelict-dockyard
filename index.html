@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="废弃船坞：轨道上的末日废墟，three.js 实时渲染的电影感全景。" />
+    <title>废弃船坞 · 第七轨道船坞</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23ffb469' stroke-width='6' stroke-dasharray='150 64'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23ffb469'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div class="letterbox top"></div>
+    <div class="letterbox bottom"></div>
+
+    <div id="hud">
+      <header class="title">
+        <div class="kicker">ORBITAL SHIPYARD 07</div>
+        <h1>废弃船坞</h1>
+      </header>
+      <div class="meta">
+        <div class="row">
+          <span class="dot"></span>
+          <span>无人值守 · 停工第 2,417 天</span>
+        </div>
+        <button class="gpu" id="gpu" type="button" title="点击切换画质（Q）"></button>
+      </div>
+      <div class="gpu-tip" id="gpuTip"></div>
+
+      <div class="shot">
+        <div class="shot-no"><span id="shotNo">01</span><i>/06</i></div>
+        <div class="shot-text">
+          <div class="shot-name" id="shotName">全景</div>
+          <div class="shot-en" id="shotEn">ESTABLISHING</div>
+        </div>
+        <div class="shot-bar" id="shotBar"><i></i></div>
+      </div>
+
+      <nav class="shots" id="shots" aria-label="机位"></nav>
+
+      <div class="hint">
+        <span>拖拽 接管镜头</span>
+        <span>滚轮 缩放</span>
+        <span>1–6 机位</span>
+        <span>空格 自动运镜</span>
+        <span>L 宽银幕</span>
+        <span>H 隐藏界面</span>
+        <span>F 全屏</span>
+      </div>
+    </div>
+
+    <div id="loader">
+      <div class="kicker">ORBITAL SHIPYARD 07</div>
+      <div class="name">废弃船坞</div>
+      <div class="bar"><i></i></div>
+      <div class="label">正在重建船坞</div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

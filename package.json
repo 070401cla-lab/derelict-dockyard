@@ -1,0 +1,13 @@
+{
+  "name": "derelict-dockyard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "废弃船坞 · 轨道上的末日废墟 · three.js 电影感全景",
+  "scripts": {
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}
